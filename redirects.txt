@@ -1,0 +1,2 @@
+RewriteRule ^/_next/static/css/383e1e45c565d553.css$ https://dentiquebillingsolutions.com/_next/static/css/styles.css [R=301,L]
+RewriteRule ^/_next/static/css/40ea72c8f5f5e00b.css$ https://dentiquebillingsolutions.com/_next/static/css/styles.css [R=301,L]
